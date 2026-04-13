@@ -1,0 +1,2 @@
+cn.com.tiarea.framework.quartz.config.AuditXxlJobAutoConfiguration
+cn.com.tiarea.framework.quartz.config.AuditAsyncAutoConfiguration

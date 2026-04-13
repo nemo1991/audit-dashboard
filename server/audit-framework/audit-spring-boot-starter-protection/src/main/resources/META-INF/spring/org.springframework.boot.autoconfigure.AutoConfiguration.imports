@@ -1,0 +1,4 @@
+cn.com.tiarea.framework.idempotent.config.AuditIdempotentConfiguration
+cn.com.tiarea.framework.lock4j.config.AuditLock4jConfiguration
+cn.com.tiarea.framework.ratelimiter.config.AuditRateLimiterConfiguration
+cn.com.tiarea.framework.signature.config.AuditApiSignatureAutoConfiguration

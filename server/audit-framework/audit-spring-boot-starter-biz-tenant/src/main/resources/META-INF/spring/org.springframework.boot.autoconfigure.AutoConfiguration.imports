@@ -1,0 +1,2 @@
+cn.com.tiarea.framework.tenant.config.AuditTenantRpcAutoConfiguration
+cn.com.tiarea.framework.tenant.config.AuditTenantAutoConfiguration

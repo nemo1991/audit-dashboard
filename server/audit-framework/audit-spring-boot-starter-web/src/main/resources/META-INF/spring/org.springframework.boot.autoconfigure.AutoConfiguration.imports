@@ -1,0 +1,7 @@
+cn.com.tiarea.framework.apilog.config.AuditApiLogAutoConfiguration
+cn.com.tiarea.framework.jackson.config.AuditJacksonAutoConfiguration
+cn.com.tiarea.framework.swagger.config.AuditSwaggerAutoConfiguration
+cn.com.tiarea.framework.web.config.AuditWebAutoConfiguration
+cn.com.tiarea.framework.apilog.config.AuditApiLogRpcAutoConfiguration
+cn.com.tiarea.framework.xss.config.AuditXssAutoConfiguration
+cn.com.tiarea.framework.encrypt.config.AuditApiEncryptAutoConfiguration

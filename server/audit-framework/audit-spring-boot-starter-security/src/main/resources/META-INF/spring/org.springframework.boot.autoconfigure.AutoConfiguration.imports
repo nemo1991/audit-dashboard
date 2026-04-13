@@ -1,0 +1,5 @@
+cn.com.tiarea.framework.security.config.AuditSecurityRpcAutoConfiguration
+cn.com.tiarea.framework.security.config.AuditSecurityAutoConfiguration
+cn.com.tiarea.framework.security.config.AuditWebSecurityConfigurerAdapter
+cn.com.tiarea.framework.operatelog.config.AuditOperateLogConfiguration
+cn.com.tiarea.framework.operatelog.config.AuditOperateLogRpcAutoConfiguration

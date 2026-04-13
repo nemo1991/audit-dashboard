@@ -1,0 +1,12 @@
+spring:
+  cloud:
+    nacos:
+      server-addr: ft-n1:28848
+      username: nacos
+      password: asdf1234.,
+      discovery:
+        namespace: dev
+        group: audit
+      config:
+        namespace: dev
+        group: audit

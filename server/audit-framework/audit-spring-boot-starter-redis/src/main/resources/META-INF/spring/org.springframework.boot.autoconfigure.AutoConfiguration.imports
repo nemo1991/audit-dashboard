@@ -1,0 +1,2 @@
+cn.com.tiarea.framework.redis.config.AuditRedisAutoConfiguration
+cn.com.tiarea.framework.redis.config.AuditCacheAutoConfiguration

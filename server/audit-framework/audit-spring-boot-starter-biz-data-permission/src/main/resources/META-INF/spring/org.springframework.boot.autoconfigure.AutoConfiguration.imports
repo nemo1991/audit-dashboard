@@ -1,0 +1,3 @@
+cn.com.tiarea.framework.datapermission.config.AuditDataPermissionAutoConfiguration
+cn.com.tiarea.framework.datapermission.config.AuditDeptDataPermissionAutoConfiguration
+cn.com.tiarea.framework.datapermission.config.AuditDataPermissionRpcAutoConfiguration

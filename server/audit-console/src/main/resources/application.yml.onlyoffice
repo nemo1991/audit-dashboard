@@ -1,0 +1,17 @@
+## OnlyOffice 配置
+
+### OnlyOffice Document Server 配置
+onlyoffice:
+  # OnlyOffice Document Server 地址
+  # 例如：http://localhost:8080 或 https://onlyoffice.example.com
+  server-url: ${ONLYOFFICE_SERVER_URL:http://localhost:8080}
+  # OnlyOffice 密钥（用于 JWT 签名验证）
+  # 如果 OnlyOffice 服务器配置了 JWT 验证，则必须填写
+  secret: ${ONLYOFFICE_SECRET:}
+  # 转换超时时间（毫秒，默认 60000）
+  timeout: ${ONLYOFFICE_TIMEOUT:60000}
+  # S3 存储配置（用于 OnlyOffice 访问源文档）
+  storage-url: ${ONLYOFFICE_STORAGE_URL:}
+  bucket: ${ONLYOFFICE_BUCKET:}
+  access-key: ${ONLYOFFICE_ACCESS_KEY:}
+  access-secret: ${ONLYOFFICE_ACCESS_SECRET:}

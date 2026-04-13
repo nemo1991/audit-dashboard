@@ -1,0 +1,3 @@
+cn.com.tiarea.framework.mq.redis.config.AuditRedisMQProducerAutoConfiguration
+cn.com.tiarea.framework.mq.redis.config.AuditRedisMQConsumerAutoConfiguration
+cn.com.tiarea.framework.mq.rabbitmq.config.AuditRabbitMQAutoConfiguration

@@ -1,0 +1,3 @@
+cn.com.tiarea.framework.datasource.config.AuditDataSourceAutoConfiguration
+cn.com.tiarea.framework.mybatis.config.AuditMybatisAutoConfiguration
+cn.com.tiarea.framework.translate.config.AuditTranslateAutoConfiguration
